@@ -1,2 +1,2 @@
 # PIANETINO
-GIoco spustico per 3ds
+Gioco spustico per 3ds
